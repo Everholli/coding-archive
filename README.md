@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Everholli/coding-archive/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Everholli/coding-archive/tree/master/0215-kth-largest-element-in-an-array) |
 | [0219-contains-duplicate-ii](https://github.com/Everholli/coding-archive/tree/master/0219-contains-duplicate-ii) |
+| [0268-missing-number](https://github.com/Everholli/coding-archive/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Everholli/coding-archive/tree/master/0287-find-the-duplicate-number) |
 | [0622-design-circular-queue](https://github.com/Everholli/coding-archive/tree/master/0622-design-circular-queue) |
 | [0704-binary-search](https://github.com/Everholli/coding-archive/tree/master/0704-binary-search) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Everholli/coding-archive/tree/master/0141-linked-list-cycle) |
 | [0219-contains-duplicate-ii](https://github.com/Everholli/coding-archive/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/Everholli/coding-archive/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/Everholli/coding-archive/tree/master/0268-missing-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/Everholli/coding-archive/tree/master/0424-longest-repeating-character-replacement) |
 | [0752-open-the-lock](https://github.com/Everholli/coding-archive/tree/master/0752-open-the-lock) |
 | [0953-verifying-an-alien-dictionary](https://github.com/Everholli/coding-archive/tree/master/0953-verifying-an-alien-dictionary) |
@@ -69,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Everholli/coding-archive/tree/master/0049-group-anagrams) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Everholli/coding-archive/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/Everholli/coding-archive/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/Everholli/coding-archive/tree/master/0268-missing-number) |
 | [0853-car-fleet](https://github.com/Everholli/coding-archive/tree/master/0853-car-fleet) |
 ## String
 |  |
@@ -131,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Everholli/coding-archive/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0268-missing-number](https://github.com/Everholli/coding-archive/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/Everholli/coding-archive/tree/master/0509-fibonacci-number) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Everholli/coding-archive/tree/master/3345-smallest-divisible-digit-product-i) |
 ## Design
@@ -203,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/Everholli/coding-archive/tree/master/0033-search-in-rotated-sorted-array) |
 | [0074-search-a-2d-matrix](https://github.com/Everholli/coding-archive/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Everholli/coding-archive/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0268-missing-number](https://github.com/Everholli/coding-archive/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Everholli/coding-archive/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/Everholli/coding-archive/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Everholli/coding-archive/tree/master/0875-koko-eating-bananas) |
@@ -211,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Everholli/coding-archive/tree/master/0078-subsets) |
+| [0268-missing-number](https://github.com/Everholli/coding-archive/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Everholli/coding-archive/tree/master/0287-find-the-duplicate-number) |
 ## Tree
 |  |
